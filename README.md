@@ -116,17 +116,6 @@ All company details, stakeholder roles, targets, sample volumes, timelines, and 
 
 This reference case does not claim that the product has been implemented or that the proposed targets have been achieved. The PoC and MVP sections describe a proposed approach and example acceptance criteria.
 
-## 9. Suggested portfolio walkthrough
-
-When presenting this case study in an interview:
-
-1. Explain the business problem and the decisions the product supports.
-2. Show how the BRD turns the problem into outcomes and scope.
-3. Explain how the PRD defines users, requirements, metrics, and service expectations.
-4. Describe which uncertainties the PoC is designed to resolve.
-5. Explain why the MVP excludes non-essential features and how success will be measured.
-
 ---
 
 *Created as an illustrative Data Product Management portfolio case study.*
-
