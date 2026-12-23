@@ -1,4 +1,4 @@
-# Data Product Management — Reference Case Study
+# Data Product Management - Reference Case Study
 
 > A practical portfolio example showing how a Data Product Manager can frame a business problem, define product requirements, validate feasibility, coordinate stakeholders, and design an initial data product.
 
