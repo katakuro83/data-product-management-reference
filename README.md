@@ -40,10 +40,10 @@ The proposed **Order Performance Data Product** provides trusted, documented, an
 
 | # | Artefact | Purpose | File |
 |---:|---|---|---|
-| 01 | BRD — Business Requirements Document | Business context, objectives, scope, stakeholders, benefits | [01_BRD.md](docs/01_BRD.md) |
-| 02 | PRD — Product Requirements Document | Users, requirements, data capabilities, metrics, acceptance criteria | [02_PRD.md](docs/02_PRD.md) |
-| 03 | PoC — Proof of Concept | Feasibility questions, experiment design, evidence, decision | [03_POC.md](docs/03_POC.md) |
-| 04 | MVP — Minimum Viable Product | Release scope, user journey, delivery plan, launch criteria | [04_MVP.md](docs/04_MVP.md) |
+| 01 | BRD - Business Requirements Document | Business context, objectives, scope, stakeholders, benefits | [01_BRD.md](docs/01_BRD.md) |
+| 02 | PRD - Product Requirements Document | Users, requirements, data capabilities, metrics, acceptance criteria | [02_PRD.md](docs/02_PRD.md) |
+| 03 | PoC - Proof of Concept | Feasibility questions, experiment design, evidence, decision | [03_POC.md](docs/03_POC.md) |
+| 04 | MVP - Minimum Viable Product | Release scope, user journey, delivery plan, launch criteria | [04_MVP.md](docs/04_MVP.md) |
 
 ### Product management and governance
 
